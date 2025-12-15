@@ -1,0 +1,9 @@
+npm install express
+npm install -g express-generator@4
+express myapp1
+cd myapp1
+npm install
+npm audit fix --force
+SET DEBUG=myapp1:*
+npm start
+
